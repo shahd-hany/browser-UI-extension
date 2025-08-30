@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+img{
+    width:100%;
+}
+@font-face {
+    font-family: "Noto Sans";
+    src: url(../assets/fonts/NotoSans-VariableFont_wdth\,wght.ttf);
+    font-weight:400 500 700 ;
+}
+.btn {
+@apply rounded-full px-6 py-2  shadow-sm  
+}
+.filter-btn {
+@apply border-neutral-200 border dark:text-white  bg-white dark:bg-neutral-700 dark:border-neutral-600 hover:bg-neutral-0 hover:text-neutral-500 dark:hover:bg-neutral-600 dark:hover:text-white
+}
+.active-btn {
+    @apply bg-red-500  text-white dark:text-neutral-900 font-medium
+
+}
